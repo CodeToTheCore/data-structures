@@ -1,3 +1,5 @@
+![data-structures banner](docs/banner.png)
+
 # Data Structures in JavaScript
 
 Classic data structures built from scratch, with tests. I started the linked list in June 2025 while studying computer-science fundamentals. In October 2026 I finished it and added a stack, a queue, and a binary search tree.
